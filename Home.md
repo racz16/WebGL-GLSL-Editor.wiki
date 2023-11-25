@@ -6,7 +6,7 @@ The goal of this wiki is to make it easier to understand how this project works.
 
 ## The extension
 
-This is a **VS Code** extension, and its goal is to add full language support for **GLSL ES** 100 and **GLSL ES** 300 (the versions that are usable in **WebGL** 1 and 2). If you want to know more about the extension's features, read the [README.md](#), and the [CHANGELOG.md](#) files. The extension is published under the MIT license, which you can read in the [LICENSE.txt](#) file.
+This is a **VS Code** extension, and its goal is to add full language support for **GLSL ES** 100 and **GLSL ES** 300 (the versions that are usable in **WebGL** 1 and 2). If you want to know more about the extension's features, read the [README.md](https://github.com/racz16/WebGL-GLSL-Editor/blob/master/README.md), and the [CHANGELOG.md](https://github.com/racz16/WebGL-GLSL-Editor/blob/master/CHANGELOG.md) files. The extension is published under the MIT license, which you can read in the [LICENSE.txt](https://github.com/racz16/WebGL-GLSL-Editor/blob/master/LICENSE.txt) file.
 The extension is published, and it's available both in [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=raczzalan.webgl-glsl-editor), and in **VS Code**'s extensions tab.
 
 ## Contributions
@@ -16,7 +16,7 @@ If you have an idea to improve the project, feel free to implement it, and creat
 * It has to add something useful to the extension or fix a bug
 * Good code quality
 * It can't go beyond the scope of **GLSL ES** 100 and 300 (so please, don't implement features that are not available there, like the `#include` directive)
-* The [CI pipeline](#) has to run successfully
+* The [CI pipeline](https://github.com/racz16/WebGL-GLSL-Editor/wiki/5.3-%7C-CI-and-CD-pipelines) has to run successfully
 
 ## Feature requests 
 
@@ -44,4 +44,4 @@ My name is Zalán Rácz and I implemented almost the whole extension. You can fi
 
 * [GLSL ES 100 specification](https://www.khronos.org/files/opengles_shading_language.pdf)
 * [GLSL ES 300 specification](https://registry.khronos.org/OpenGL/specs/es/3.0/GLSL_ES_Specification_3.00.pdf)
-* [VS Code documentation: Overview](https://code.visualstudio.com/api)
+* [VS Code documentation: Extension API](https://code.visualstudio.com/api)
